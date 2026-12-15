@@ -308,7 +308,7 @@ The script supports three LLM providers and picks one based on your environment:
 |---|---|---|
 | Anthropic (default) | `ANTHROPIC_API_KEY` | `claude-sonnet-4-20250514` |
 | [MiniMax](https://www.minimax.io/) | `MINIMAX_API_KEY` | `MiniMax-M2.7` (204 K context) |
-| [Atlas Cloud](https://www.atlascloud.ai/) | `ATLASCLOUD_API_KEY` | `openai/gpt-4.1-mini` |
+| [Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_medium=link&utm_campaign=comfyui-api) | `ATLASCLOUD_API_KEY` | `openai/gpt-4.1-mini` |
 
 Provider priority is Anthropic, MiniMax, then Atlas Cloud when multiple variables are set.
 MiniMax and Atlas Cloud use OpenAI-compatible endpoints, so no extra dependencies are needed.
